@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Connector Builder 1.3.1</title>
+      <pubDate>Thu, 03 Dec 2026 00:23:17 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Log tab: Export… (CSV copy, formula-safe) and Show in Finder.</li><li>Settings: keep the log Forever, with a note that it can take up space fast and how much it uses now.</li></ul>]]></description>
+      <enclosure url="https://github.com/plain-and-simple/connector-builder-releases/releases/download/v1.3.1/ConnectorBuilder-1.3.1.dmg" type="application/octet-stream" sparkle:edSignature="wM5uF4rQn7EHXB/GNWXWcK1m8L6OlAXk1jd/OGLgFt3VGROASslpMeoGcqp44nEqKaA32zbWIMkvd+mIRzPzAA==" length="49569103" />
+    </item>
+    <item>
       <title>Connector Builder 1.3</title>
       <pubDate>Thu, 03 Dec 2026 00:06:01 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
