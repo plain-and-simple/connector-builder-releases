@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Connector Builder 1.3.2</title>
+      <pubDate>Thu, 03 Dec 2026 00:30:43 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Connect › step 2: each choice is labelled (Easiest · changes on restart / Permanent · most control / Advanced),</li><li>&quot;My own Cloudflare address&quot; steps match Cloudflare&#x27;s current dashboard (Networking › Tunnels, Routes ›</li><li>A key for a tunnel Cloudflare can&#x27;t find now says so plainly instead of showing Cloudflare&#x27;s raw error.</li></ul>]]></description>
+      <enclosure url="https://github.com/plain-and-simple/connector-builder-releases/releases/download/v1.3.2/ConnectorBuilder-1.3.2.dmg" type="application/octet-stream" sparkle:edSignature="rUFfw3ChR1/8dD/vGYDLXWnFAHXcYGlSsXDxFJFCqgaACk+RP3dmQdrc3tRTMAULA85CPdDeyDyNzUlJBkfkDA==" length="49628333" />
+    </item>
+    <item>
       <title>Connector Builder 1.3.1</title>
       <pubDate>Thu, 03 Dec 2026 00:23:17 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
