@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Connector Builder 1.4</title>
+      <pubDate>Thu, 03 Dec 2026 01:20:38 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>**File types are chosen per folder.** Adding a folder asks which types it may share (Text, Documents,</li><li>**The approval code is no longer in notifications** — only in the Connector Builder window (the menu bar item</li><li>**Approval guessing is stopped:** 5 wrong codes for a connector, across any number of requests, cancel its</li><li>**Turning Internet Access off in the menu bar removes every approved app**; each needs a new code afterwards.</li><li>**Your whole disk, Home and ~/Library can&#x27;t be shared** (they contain Connector Builder&#x27;s own settings); folders</li><li>**Wider built-in blocklist:** more SSH keys, certificates and password vaults, `.aws`, `.gnupg`, `.kube`,</li><li>Paths are compared the way the disk compares names (exact on case-sensitive volumes).</li><li>A tunnel that rewrites the Host to 127.0.0.1 is refused instead of treated as local; private and link-local</li><li>An empty `list_directory` no longer reveals write-only folders or files.</li><li>After opening a file, the app confirms it is the file the guard checked (and only then truncates for a replace);</li></ul>]]></description>
+      <enclosure url="https://github.com/plain-and-simple/connector-builder-releases/releases/download/v1.4/ConnectorBuilder-1.4.dmg" type="application/octet-stream" sparkle:edSignature="u8MRxQ56Tl3GRMXGOF56MQUK/2C+g0M3dRwxDNiSlfQRmfsMYRMxw4FTCKXHfGTvvnwUPAObbMQoIy6grY7aCQ==" length="49669109" />
+    </item>
+    <item>
       <title>Connector Builder 1.3.3</title>
       <pubDate>Thu, 03 Dec 2026 00:48:30 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
