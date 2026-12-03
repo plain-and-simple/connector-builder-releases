@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Connector Builder 1.3.3</title>
+      <pubDate>Thu, 03 Dec 2026 00:48:30 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Fix: switching from &quot;Free Cloudflare address&quot; to another choice (or turning internet access off) crashed</li><li>Connect tab: a dot beside each AI app that has connected (green: within the hour, gray: before), with</li></ul>]]></description>
+      <enclosure url="https://github.com/plain-and-simple/connector-builder-releases/releases/download/v1.3.3/ConnectorBuilder-1.3.3.dmg" type="application/octet-stream" sparkle:edSignature="iiKw4KtZ6lz0gVjlswDALPsA/0MJ/oUm4NKSHsBeODIJDC1kXFdqEXGeUlAMJCUVkjq3EMq/3gVwKhf5rwX4Aw==" length="49691870" />
+    </item>
+    <item>
       <title>Connector Builder 1.3.2</title>
       <pubDate>Thu, 03 Dec 2026 00:30:43 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
